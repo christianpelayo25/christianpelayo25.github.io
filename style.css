@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+   
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+  }
+   
+  h1, h2, h3, h4, h5 {
+    font-family: Georgia, serif;
+  }
+   
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+   
+  img {
+    width: 100%;
+  }
+   
+  .container {
+    width: 85%;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+   
+  #header {
+    padding: 15px 0;
+  }
+   
+  .logo {
+    float: left;
+    font-size: 28px;
+    color: rosybrown;
+  }
+   
+  .nav {
+    float: right;
+    padding-top: 8px;
+  }
+   
+  .nav a {
+    margin-left: 20px;
+  }
+   
+  .hero {
+    background: black url("banner-bg.jpg") no-repeat center / cover;
+    height: 400px;
+    padding-top: 150px;
+    color: white;
+  }
+   
+  .hero h2 {
+    font-size: 60px;
+    color: rosybrown;
+  }
+   
+  .hero p {
+    margin: 10px 0 20px;
+  }
+   
+  .button {
+    display: inline-block;
+    padding: 12px 20px;
+    color: white;
+  }
+   
+  .dark {
+    background-color: darkslategray;
+  }
+   
+  .light {
+    background-color: gray;
+  }
+   
+  .cards {
+    margin: 60px auto;
+  }
+   
+  .card {
+    float: left;
+    width: 48%;
+    height: 210px;
+    margin: 1%;
+    padding-top: 80px;
+    background-color: dimgray;
+    background-size: cover;
+    color: white;
+  }
+   
+  .card h3 {
+    margin: 0 30px 10px;
+    font-size: 28px;
+  }
+   
+  .card a {
+    margin-left: 30px;
+    text-decoration: underline;
+  }
+   
+  .card-1 { background-image: url("ads-img1.jpg"); }
+  .card-2 { background-image: url("ads-img2.jpg"); }
+  .card-3 { background-image: url("ads-img3.jpg"); }
+  .card-4 { background-image: url("ads-img4.jpg"); }
+  .card-5 { background-image: url("ads-img5.jpg"); }
+  .card-6 { background-image: url("ads-img6.jpg"); }
+   
+  .subtitle {
+    text-align: center;
+    font-style: italic;
+    color: peru;
+  }
+   
+  .section-title {
+    width: 350px;
+    margin: 0 auto 30px;
+    text-align: center;
+    font-size: 22px;
+    border-bottom: 2px solid tan;
+  }
+   
+  .products {
+    margin-bottom: 60px;
+    overflow: hidden;
+  }
+   
+  .product {
+    float: left;
+    width: 23%;
+    margin: 1%;
+  }
+   
+  .product img {
+    height: 250px;
+    background-color: lightgray;
+  }
+   
+  .stars {
+    font-size: 8px;
+  }
+   
+  .discount {
+    background: darkgreen url("discount-img.jpg") no-repeat center / cover;
+    height: 190px;
+    margin-bottom: 60px;
+    padding-top: 40px;
+    text-align: center;
+    color: white;
+  }
+   
+  .discount h2 {
+    margin: 5px 0 15px;
+    font-size: 30px;
+  }
+   
+  #reservation {
+    margin-bottom: 60px;
+  }
+   
+  .form-box {
+    padding: 20px;
+    background-color: whitesmoke;
+    overflow: hidden;
+  }
+   
+  .form-column {
+    float: left;
+    width: 46%;
+    margin: 2%;
+  }
+   
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    line-height: 30px;
+  }
+   
+  .inline {
+    display: inline;
+  }
+   
+  input, select, textarea {
+    width: 90%;
+    padding: 10px;
+    border: none;
+  }
+   
+  input[type="radio"],
+  input[type="checkbox"] {
+    width: auto;
+  }
+   
+  .form-box h5 {
+    margin-top: 20px;
+    text-align: center;
+  }
+   
+  .center {
+    text-align: center;
+  }
+   
+  button {
+    padding: 12px;
+    border: none;
+    background-color: tan;
+    color: white;
+  }
+   
+  .form-box button {
+    width: 100%;
+    margin-top: 10px;
+  }
+   
+  #footer {
+    background: black url("footer-img.jpg") no-repeat center / cover;
+    padding-top: 30px;
+    color: white;
+  }
+   
+  .footer-column {
+    float: left;
+    width: 23%;
+    margin: 1%;
+    font-size: 12px;
+  }
+   
+  .footer-column h4 {
+    margin: 10px 0;
+    font-size: 14px;
+  }
+   
+  .footer-column p {
+    margin-bottom: 8px;
+  }
+   
+  .footer-column th,
+  .footer-column td {
+    padding-right: 15px;
+    text-align: left;
+    font-weight: normal;
+  }
+   
+  .footer-column input {
+    width: 50%;
+    padding: 8px;
+  }
+   
+  .footer-column button {
+    padding: 8px 12px;
+  }
+   
+  .footer-bottom {
+    padding: 20px 0;
+    font-size: 12px;
+  }
+   
+  .footer-bottom span {
+    float: left;
+    width: 33%;
+  }
